@@ -2,6 +2,104 @@
 
 Every Andromon release, newest first. Written by the build; don't edit by hand.
 
+## v2.0.0 (build 9) · 2026-11-30
+
+Andromon 2.0 is the biggest update yet: new AI features that run on your own computer, automations, search across everything, and a fresh look for most pages.
+
+### New
+
+- **AI features** (off until you turn them on in Settings › AI features):
+  - **Ask your phone**: a built-in assistant that answers questions about your phone and acts on it. It runs on your own computer with [Ollama](https://ollama.com), so nothing leaves it. Open it with Ctrl/⌘ + J.
+  - **Voice typing**: speak instead of typing in messages, notification replies, the screen mirror and any text field (Ctrl/⌘ + Shift + Space). Speech becomes text on this computer with Whisper.
+  - **AI access (MCP)**: lets AI apps such as Claude Desktop, Claude Code, LM Studio and Cursor use the connected phone. You choose what they may see and whether they must ask before making changes.
+- **Automations**: rules that run on their own when a phone connects or disconnects, the battery or free storage reaches a level, a notification arrives, an app is installed, the phone joins a Wi‑Fi network, or at a time of day. They can alert you, copy new photos, back up the phone, sync folders, turn on Do Not Disturb, open an app and more.
+- **Search everything** (Ctrl/⌘ + K): one box that finds pages, settings and quick actions, and, with a phone connected, its apps, files, contacts and messages.
+- **Runs in the background**: closing the window keeps Andromon running in the menu bar or system tray, so automations and AI access keep working. It can also start with your computer.
+- **Wallpapers & tones**: save the phone's home and lock screen wallpapers or set new ones from this computer, and play, save, add and choose its ringtones, notification and alarm sounds.
+- **Photo editor** (Photos › Edit): rotate, flip, crop, and adjust brightness, contrast, saturation and warmth, all on this computer.
+- **Custom colour theme**: pick any colour and Andromon makes matching light and dark shades that stay readable.
+
+### Improved
+
+- Settings are sorted into categories, each on its own page, like on a phone.
+- Reworked Files, Notifications, Wi‑Fi transfer and Controls pages. Controls now has Quick actions.
+- Music has a ten-band equalizer with presets.
+- Andromon asks in a confirmation dialog before anything is deleted or changed.
+- Toolbars use icons that show their name when you point at them, and empty lists show a picture.
+- Report a bug and Send feedback have moved into Settings.
+- Andromon is now licensed under GPL-3.0, like the phone app.
+
+### Phone app 2.0
+
+- Lets Andromon on the computer save and set the phone's wallpapers.
+- Reworked Transfer screen.
+- Report a bug and Send feedback on their own page in Settings.
+
+### Every change
+
+#### Desktop and web
+
+- Skip onnxruntime-node's CUDA download in the release build (`85faf41`)
+- Release 2.0.0 with companion 2.0.0 (`655ad20`)
+- Put a version's own release notes above its list of commits (`0809f83`)
+- Make AI features opt-in, and add voice typing (`fc7f53b`)
+- Keep running in the menu bar or system tray (`7b60d53`)
+- Add Ask your phone: a private assistant with Ollama (`d7fa288`)
+- Start the companion on the Wallpapers page and try again when it's unreachable (`d72514d`)
+- Add a Wallpapers & tones page (`a4fa877`)
+- Describe the new and reworked pages in the README (`c53f0de`)
+- Mark the Developer tools as beta (`618238d`)
+- Give Test automation tabs and icon buttons (`2442d23`)
+- Show a picture on empty lists (`960f694`)
+- Move Feedback into Settings, and show Downloads only while one runs (`18731b7`)
+- Group the buttons at the top into one row of icons (`f8a0ac1`)
+- Rework the Wi‑Fi transfer page (`606bf29`)
+- Add a photo editor (`3476932`)
+- Rework the Notifications page (`4a93ca6`)
+- Rebuild the Controls page and add Quick actions (`784559d`)
+- Add AI access: an MCP server for AI apps (`e5ceec6`)
+- Add Search everything (Ctrl/Cmd + K) (`6f6890c`)
+- Add an Automations page (`36f1210`)
+- Rework the Files page (`bb106b3`)
+- Add an equalizer and icon toolbar to Music (`7ff11c8`)
+- Add icon buttons that name themselves, and page tabs (`970b209`)
+- Ask in a confirmation dialog instead of two-click buttons (`2d8ff90`)
+- Add a custom colour theme (`6465560`)
+- Sort Settings into categories, each on its own page (`11f367e`)
+- Add a design guide for the desktop app (`f1a59b1`)
+- feat: automate publishing issue templates and enabling discussions in releases repo (`09321f2`)
+- Add Report a bug and Send feedback, which open GitHub filled in (`a419b76`)
+- feat: add automated daily download stats workflow and script (`f004d0f`)
+- feat: add automated release download statistics tracking and reporting (`02b67d4`)
+- Say Linux in the README's opening line (`195c5de`)
+- License Andromon under GPL-3.0, like the companion app (`2fe1e6d`)
+
+#### Phone app 2.0.0 (build 12)
+
+- Rework the Transfer screen (`1238a75`)
+- Give Feedback its own page in Settings (`28a85d1`)
+- Add wallpaper methods for the PC's Wallpapers & tones page (`38d627f`)
+- Add Report a bug and Send feedback to Settings › About (`178c1cf`)
+- Add a UI and theming guide for the companion app (`a6b3c55`)
+- Point the README's downloads to Andromon_Releases (`8decb9d`)
+
+### Downloads
+
+- Linux x64 (deb): [Andromon-2.0.0-amd64.deb](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.0/Andromon-2.0.0-amd64.deb), 108.5 MB
+- Linux arm64 (AppImage): [Andromon-2.0.0-arm64.AppImage](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.0/Andromon-2.0.0-arm64.AppImage), 135.5 MB
+- Linux arm64 (deb): [Andromon-2.0.0-arm64.deb](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.0/Andromon-2.0.0-arm64.deb), 103.3 MB
+- macOS arm64 (dmg): [Andromon-2.0.0-arm64.dmg](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.0/Andromon-2.0.0-arm64.dmg), 130.6 MB
+- macOS x64 (dmg): [Andromon-2.0.0-x64.dmg](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.0/Andromon-2.0.0-x64.dmg), 137.8 MB
+- Linux x64 (AppImage): [Andromon-2.0.0-x86_64.AppImage](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.0/Andromon-2.0.0-x86_64.AppImage), 134.3 MB
+- Android (apk): [Andromon-Companion-2.0.0.apk](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.0/Andromon-Companion-2.0.0.apk), 1.5 MB
+- Windows arm64 (exe): [Andromon-Setup-2.0.0-arm64.exe](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.0/Andromon-Setup-2.0.0-arm64.exe), 121.2 MB
+- Windows ia32 (exe): [Andromon-Setup-2.0.0-ia32.exe](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.0/Andromon-Setup-2.0.0-ia32.exe), 105.3 MB
+- Windows x64 (exe): [Andromon-Setup-2.0.0-x64.exe](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.0/Andromon-Setup-2.0.0-x64.exe), 127.2 MB
+- Windows (exe): [Andromon-Setup-2.0.0.exe](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.0/Andromon-Setup-2.0.0.exe), 247.6 MB
+- Web (zip): [Andromon-Web-2.0.0.zip](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.0/Andromon-Web-2.0.0.zip), 7.6 MB
+
+The web build runs in Chrome or Edge: unzip it and upload the files to any static host.
+
 ## v1.0.5 (build 5) · 2026-11-19
 
 ### Desktop and web
