@@ -2,6 +2,45 @@
 
 Every Andromon release, newest first. Written by the build; don't edit by hand.
 
+## v2.0.1 (build 10) · 2026-11-30
+
+A new version of the phone app.
+
+### Phone app 2.0.1
+
+- Report a bug and Send feedback no longer close the app on Android 8.
+
+### Desktop
+
+- Comes with phone app 2.0.1 and offers to update the phone app on connected phones.
+
+### Every change
+
+#### Desktop and web
+
+- Release 2.0.1 with companion 2.0.1 (`2835b76`)
+
+#### Phone app 2.0.1 (build 13)
+
+- Fix the lint errors that failed the companion build (`fc14bcb`)
+
+### Downloads
+
+- Linux x64 (deb): [Andromon-2.0.1-amd64.deb](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-2.0.1-amd64.deb), 108.5 MB
+- Linux arm64 (AppImage): [Andromon-2.0.1-arm64.AppImage](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-2.0.1-arm64.AppImage), 135.5 MB
+- Linux arm64 (deb): [Andromon-2.0.1-arm64.deb](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-2.0.1-arm64.deb), 103.3 MB
+- macOS arm64 (dmg): [Andromon-2.0.1-arm64.dmg](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-2.0.1-arm64.dmg), 130.6 MB
+- macOS x64 (dmg): [Andromon-2.0.1-x64.dmg](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-2.0.1-x64.dmg), 137.8 MB
+- Linux x64 (AppImage): [Andromon-2.0.1-x86_64.AppImage](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-2.0.1-x86_64.AppImage), 134.3 MB
+- Android (apk): [Andromon-Companion-2.0.1.apk](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-Companion-2.0.1.apk), 1.5 MB
+- Windows arm64 (exe): [Andromon-Setup-2.0.1-arm64.exe](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-Setup-2.0.1-arm64.exe), 121.2 MB
+- Windows ia32 (exe): [Andromon-Setup-2.0.1-ia32.exe](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-Setup-2.0.1-ia32.exe), 105.3 MB
+- Windows x64 (exe): [Andromon-Setup-2.0.1-x64.exe](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-Setup-2.0.1-x64.exe), 127.2 MB
+- Windows (exe): [Andromon-Setup-2.0.1.exe](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-Setup-2.0.1.exe), 247.6 MB
+- Web (zip): [Andromon-Web-2.0.1.zip](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-Web-2.0.1.zip), 7.6 MB
+
+The web build runs in Chrome or Edge: unzip it and upload the files to any static host.
+
 ## v2.0.0 (build 9) · 2026-11-30
 
 Andromon 2.0 is the biggest update yet: new AI features that run on your own computer, automations, search across everything, and a fresh look for most pages.
