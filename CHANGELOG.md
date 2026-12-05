@@ -2,6 +2,127 @@
 
 Every Andromon release, newest first. Written by the build; don't edit by hand.
 
+## v2.0.2 (build 11) · 2026-12-05
+
+Andromon 2.0.2 has a redesigned Overview that shows your phone's screen live, clearer step-by-step pages, fake-location routes and a refreshed phone app.
+
+### New
+
+- **Live Overview**: the home page is built around a picture of your phone showing its screen as it is, with its details, storage and memory, eight shortcuts and Phone links.
+- **Fake location routes**: open a GeoJSON file and the phone moves along it, at walking to motorway speed or your own, with play, pause and a slider.
+- **AI apps can manage apps** (MCP): a new Manage apps switch in Settings › AI features, off at first, lets AI apps close, turn off or on, uninstall and restore apps, clear their data and change permissions. Uninstalling and clearing data always ask you in Andromon.
+- **Automations diagram**: see each rule as a branch from what triggers it.
+- **Choose the font** in Settings › Appearance: Poppins, DM Sans or your computer's own.
+
+### Changed
+
+- **Developer mode**: Test automation, App testing, Developer and Shell show when Settings › Appearance › Developer mode is on. It stays on if you already had that group open.
+- ReVanced, F-Droid, Shizuku, Automations, SD card recovery and Wallpapers & tones are in a folded More tools group in the sidebar.
+- Andromon now shares the phone with Android Studio's adb instead of closing it. Settings › Phone link › Keep other programs off the phone brings back the old behaviour.
+- Backup & restore and SD card recovery are now step by step.
+- Redesigned Folder sync, Storage map and Notifications pages.
+- New app and tray icons.
+
+### Fixed
+
+- Over Wi‑Fi, some phones failed about half of the requests with "Socket open failed", and the phone app seemed not to be running.
+- A lost Wi‑Fi connection could leave the phone app unable to answer the computer.
+- Reopening the phone app from the computer starts the link again.
+
+### Removed
+
+- Ask your phone (the Ollama assistant) and voice typing. AI access (MCP) stays.
+
+### Phone app 2.0.2
+
+- New launcher icon, with a Santa hat from 22 to 28 December.
+- Redesigned PC link screen, and a status card on each tool screen.
+- Redesigned Transfer, which now sends videos and apps too.
+- The app can follow the computer's colour theme.
+- How-to texts moved to Settings › User guide, opened from Guide buttons.
+- Stats moved from the bottom bar to Tools.
+- Direct link has a switch.
+
+### Every change
+
+#### Desktop and web
+
+- Release 2.0.2 with companion 2.0.2 (`c285fc5`)
+- Release 2.1.0 with companion 2.1.0 (`581b989`)
+- Fix Screen mirror failing to start from the Overview (`b8fe2af`)
+- Retake the user guide screenshots of every page (`d91fa76`)
+- Follow a GeoJSON route in Fake location (`0ab982e`)
+- Add smoke tests that drive the app from source (`18614d7`)
+- Make the sidebar text smaller (`0f328a7`)
+- Let people choose the app's font (`cdb0d61`)
+- Make Phone links three compact cards with icon buttons (`d950357`)
+- Show the Overview shortcuts on light grey tiles (`fa7b0c6`)
+- Draw the Overview's phone as tall as its card (`8b8035d`)
+- Show the phone's screen live on the Overview (`d6bd8c8`)
+- Redesign the Overview around a picture of the phone (`85b7e18`)
+- Draw automations as a diagram (`4db7d9e`)
+- Show SD card recovery as three steps (`cc030e8`)
+- Show Backup & restore as steps (`8300f9b`)
+- Redesign Folder sync (`dafe1bb`)
+- Redesign the Storage map (`d583c17`)
+- Hide the album and sort menus until there are photos (`c692c95`)
+- Tidy the Notifications page (`02da984`)
+- Use new app and tray icons (`3e274ec`)
+- Add Developer mode and a folded More tools group to the sidebar (`cda11cc`)
+- Send ADB service names with a closing NUL (`2e5ca94`)
+- Share the phone with Android Studio's adb instead of closing it (`22b69cc`)
+- Move the app's styles out of index.html into renderer/css (`312c19e`)
+- Split app.js into modules (`96a3e80`)
+- Stamp every build with the commit it was made from (`5cb5e39`)
+- Send the colour theme to the phone's companion (`d0465b3`)
+- style: update backup UI styles and add icon support to backup tiles (`11a148f`)
+- Let AI apps manage the phone's apps through MCP (`9ed4c34`)
+- Remove Ask your phone (`0924466`)
+- Remove voice typing (`1ca3674`)
+
+#### Phone app 2.0.2 (build 14)
+
+- Add store screenshots for F-Droid and Google Play (`7312576`)
+- Retake the user guide screenshots of every screen (`b9be17a`)
+- Redesign Transfer, and send videos and apps too (`2ca012d`)
+- Show the PC link as a picture of the laptop and this phone (`b68b203`)
+- Open the other tools with their own status card and Guide buttons (`5790f14`)
+- Redesign Battery, Saver, Network, Cleaner and Freezer as dashboards (`858dfad`)
+- Add a shared status card for the tools, and redesign Memory on it (`b7abdfa`)
+- Show which git commit a build was made from (`12c93d1`)
+- Give the app a new launcher icon, with a Christmas-week version (`3bffe91`)
+- Turn Direct link on and off with a switch (`f5828e7`)
+- Move how-to text into a new Settings › User guide (`167f304`)
+- Show the Health gauge like Memory and Battery (`1ef5110`)
+- Make the PC link card compact, with a two-way progress bar (`471b75c`)
+- Follow the computer's colour theme (`6a21685`)
+- Animate the PC link card while a computer is linked (`818eeb1`)
+- Rework the PC link screen around the link's state (`8cb9cb2`)
+- Take Stats out of the bottom bar (`9eb0184`)
+- Revert "Float the bottom bar" (`a9e0671`)
+- Float the bottom bar (`d279eac`)
+- Keep settings reads and scheduling off the first screen (`1ab0d7e`)
+- Find main-thread stalls in debug builds; let release builds be profiled (`446b986`)
+- Don't let silent PC connections block the link (`28b1ab8`)
+- Start the link when Andromon reopens the app that is already open (`ee4aa54`)
+
+### Downloads
+
+- Linux x64 (deb): [Andromon-2.0.2-amd64.deb](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-2.0.2-amd64.deb), 104.5 MB
+- Linux arm64 (AppImage): [Andromon-2.0.2-arm64.AppImage](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-2.0.2-arm64.AppImage), 130.1 MB
+- Linux arm64 (deb): [Andromon-2.0.2-arm64.deb](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-2.0.2-arm64.deb), 99.4 MB
+- macOS arm64 (dmg): [Andromon-2.0.2-arm64.dmg](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-2.0.2-arm64.dmg), 124.2 MB
+- macOS x64 (dmg): [Andromon-2.0.2-x64.dmg](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-2.0.2-x64.dmg), 131.4 MB
+- Linux x64 (AppImage): [Andromon-2.0.2-x86_64.AppImage](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-2.0.2-x86_64.AppImage), 128.9 MB
+- Android (apk): [Andromon-Companion-2.0.2.apk](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-Companion-2.0.2.apk), 1.4 MB
+- Windows arm64 (exe): [Andromon-Setup-2.0.2-arm64.exe](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-Setup-2.0.2-arm64.exe), 118.1 MB
+- Windows ia32 (exe): [Andromon-Setup-2.0.2-ia32.exe](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-Setup-2.0.2-ia32.exe), 102.2 MB
+- Windows x64 (exe): [Andromon-Setup-2.0.2-x64.exe](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-Setup-2.0.2-x64.exe), 124.0 MB
+- Windows (exe): [Andromon-Setup-2.0.2.exe](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-Setup-2.0.2.exe), 241.3 MB
+- Web (zip): [Andromon-Web-2.0.2.zip](https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-Web-2.0.2.zip), 2.5 MB
+
+The web build runs in Chrome or Edge: unzip it and upload the files to any static host.
+
 ## v2.0.1 (build 10) · 2026-11-30
 
 A new version of the phone app.

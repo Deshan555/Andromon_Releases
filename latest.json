@@ -1,131 +1,184 @@
 {
   "name": "Andromon",
-  "version": "2.0.1",
-  "build": 10,
-  "date": "2026-11-30T10:37:15.138Z",
-  "commit": "2835b76cb5ce5cd132f294edef75796a938950ca",
-  "release": "https://github.com/Deshan555/Andromon_Releases/releases/tag/v2.0.1",
+  "version": "2.0.2",
+  "build": 11,
+  "date": "2026-12-05T13:50:50.897Z",
+  "commit": "c285fc5d140ef972628d5333a56cf6ad6170eeb3",
+  "release": "https://github.com/Deshan555/Andromon_Releases/releases/tag/v2.0.2",
   "changes": [
-    "Release 2.0.1 with companion 2.0.1"
+    "Release 2.0.2 with companion 2.0.2",
+    "Release 2.1.0 with companion 2.1.0",
+    "Fix Screen mirror failing to start from the Overview",
+    "Retake the user guide screenshots of every page",
+    "Follow a GeoJSON route in Fake location",
+    "Add smoke tests that drive the app from source",
+    "Make the sidebar text smaller",
+    "Let people choose the app's font",
+    "Make Phone links three compact cards with icon buttons",
+    "Show the Overview shortcuts on light grey tiles",
+    "Draw the Overview's phone as tall as its card",
+    "Show the phone's screen live on the Overview",
+    "Redesign the Overview around a picture of the phone",
+    "Draw automations as a diagram",
+    "Show SD card recovery as three steps",
+    "Show Backup & restore as steps",
+    "Redesign Folder sync",
+    "Redesign the Storage map",
+    "Hide the album and sort menus until there are photos",
+    "Tidy the Notifications page",
+    "Use new app and tray icons",
+    "Add Developer mode and a folded More tools group to the sidebar",
+    "Send ADB service names with a closing NUL",
+    "Share the phone with Android Studio's adb instead of closing it",
+    "Move the app's styles out of index.html into renderer/css",
+    "Split app.js into modules",
+    "Stamp every build with the commit it was made from",
+    "Send the colour theme to the phone's companion",
+    "style: update backup UI styles and add icon support to backup tiles",
+    "Let AI apps manage the phone's apps through MCP",
+    "Remove Ask your phone",
+    "Remove voice typing"
   ],
   "companion": {
-    "version": "2.0.1",
-    "versionCode": 39,
-    "build": 13,
-    "commit": "8ed9ad31b19017f271afa9622ad95e8c333defc9",
+    "version": "2.0.2",
+    "versionCode": 40,
+    "build": 14,
+    "commit": "05d5392878f94e20cf28f528fe11246581bcaffb",
     "changes": [
-      "Fix the lint errors that failed the companion build"
+      "Add store screenshots for F-Droid and Google Play",
+      "Retake the user guide screenshots of every screen",
+      "Redesign Transfer, and send videos and apps too",
+      "Show the PC link as a picture of the laptop and this phone",
+      "Open the other tools with their own status card and Guide buttons",
+      "Redesign Battery, Saver, Network, Cleaner and Freezer as dashboards",
+      "Add a shared status card for the tools, and redesign Memory on it",
+      "Show which git commit a build was made from",
+      "Give the app a new launcher icon, with a Christmas-week version",
+      "Turn Direct link on and off with a switch",
+      "Move how-to text into a new Settings › User guide",
+      "Show the Health gauge like Memory and Battery",
+      "Make the PC link card compact, with a two-way progress bar",
+      "Follow the computer's colour theme",
+      "Animate the PC link card while a computer is linked",
+      "Rework the PC link screen around the link's state",
+      "Take Stats out of the bottom bar",
+      "Revert \"Float the bottom bar\"",
+      "Float the bottom bar",
+      "Keep settings reads and scheduling off the first screen",
+      "Find main-thread stalls in debug builds; let release builds be profiled",
+      "Don't let silent PC connections block the link",
+      "Start the link when Andromon reopens the app that is already open"
     ],
-    "since": "407d796693246c8937e88b5644030c834e313c66"
+    "since": "8ed9ad31b19017f271afa9622ad95e8c333defc9"
   },
   "files": [
     {
       "platform": "linux",
       "arch": "x64",
       "kind": "deb",
-      "name": "Andromon-2.0.1-amd64.deb",
-      "size": 108525716,
-      "sha256": "b8af8d0699d51079fe016dcb496ed11d8834845a6c2be686ab7d1375a9613ad8",
-      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-2.0.1-amd64.deb"
+      "name": "Andromon-2.0.2-amd64.deb",
+      "size": 104522108,
+      "sha256": "96567bb8fac782f8102524f1b7cd8b02926acedd6ab66a02680af56628efeccb",
+      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-2.0.2-amd64.deb"
     },
     {
       "platform": "linux",
       "arch": "arm64",
       "kind": "AppImage",
-      "name": "Andromon-2.0.1-arm64.AppImage",
-      "size": 135527851,
-      "sha256": "adb2aee8bb84154cc2e3ca594f4c524d636df395314b2493c70b13469211462c",
-      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-2.0.1-arm64.AppImage"
+      "name": "Andromon-2.0.2-arm64.AppImage",
+      "size": 130086716,
+      "sha256": "be3ba9bdb9c7136bda6766d06432e14647540711e5b272912cb9b6463c803236",
+      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-2.0.2-arm64.AppImage"
     },
     {
       "platform": "linux",
       "arch": "arm64",
       "kind": "deb",
-      "name": "Andromon-2.0.1-arm64.deb",
-      "size": 103342912,
-      "sha256": "24bb03f14d2efcde3cbb076ca3d74a36cbd14b054afcf222145af255166583b6",
-      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-2.0.1-arm64.deb"
+      "name": "Andromon-2.0.2-arm64.deb",
+      "size": 99387156,
+      "sha256": "2dcd435194e4d3d095e878fc5466cc2665fee93c67f06c47b8f66cdcef2745b1",
+      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-2.0.2-arm64.deb"
     },
     {
       "platform": "mac",
       "arch": "arm64",
       "kind": "dmg",
-      "name": "Andromon-2.0.1-arm64.dmg",
-      "size": 130596927,
-      "sha256": "e67cf751a7eab89766fa94cefc76cb252ab5b81e8f5aa77c3308299d1ec5399a",
-      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-2.0.1-arm64.dmg"
+      "name": "Andromon-2.0.2-arm64.dmg",
+      "size": 124203910,
+      "sha256": "9856205803d9907fcfe27199a1b0e883df0570adaa31fa2688c4735fbf97df8f",
+      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-2.0.2-arm64.dmg"
     },
     {
       "platform": "mac",
       "arch": "x64",
       "kind": "dmg",
-      "name": "Andromon-2.0.1-x64.dmg",
-      "size": 137774690,
-      "sha256": "a23c94e727b66954f4f8d8975052b15fad91855bac28ec39e0a165dfa6ba039a",
-      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-2.0.1-x64.dmg"
+      "name": "Andromon-2.0.2-x64.dmg",
+      "size": 131412773,
+      "sha256": "43bff7ceceddb254bee5a4793c5fd0d0e8f2e9aae5f77fb2bf60224c8b4c1d2b",
+      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-2.0.2-x64.dmg"
     },
     {
       "platform": "linux",
       "arch": "x64",
       "kind": "AppImage",
-      "name": "Andromon-2.0.1-x86_64.AppImage",
-      "size": 134316235,
-      "sha256": "4bed44223ed00ceb1056639ddb8f1b3d0d296b13f2349bdd439c45800db85ef7",
-      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-2.0.1-x86_64.AppImage"
+      "name": "Andromon-2.0.2-x86_64.AppImage",
+      "size": 128875767,
+      "sha256": "08f079433ec3a92876c1f5a24f9032c092a60fdaaefc95e17ccc9f77a3ef8368",
+      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-2.0.2-x86_64.AppImage"
     },
     {
       "platform": "android",
       "arch": "",
       "kind": "apk",
-      "name": "Andromon-Companion-2.0.1.apk",
-      "size": 1483152,
-      "sha256": "d51cc2b4479b0af0d3761e02cc236144c141d63c72d8de201f5fcfbc85af1532",
-      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-Companion-2.0.1.apk"
+      "name": "Andromon-Companion-2.0.2.apk",
+      "size": 1413443,
+      "sha256": "203f9f177e9a26adbea2a01e87c0788aad4a6206026223bbe2e3eb0cc97697b1",
+      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-Companion-2.0.2.apk"
     },
     {
       "platform": "windows",
       "arch": "arm64",
       "kind": "exe",
-      "name": "Andromon-Setup-2.0.1-arm64.exe",
-      "size": 121241374,
-      "sha256": "040b3f323010fe4491d240960593967ec0fcdf3f461b4a46c7c86201f7b5ab77",
-      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-Setup-2.0.1-arm64.exe"
+      "name": "Andromon-Setup-2.0.2-arm64.exe",
+      "size": 118120986,
+      "sha256": "4b2c2c5f13e2ffd02072039af2202f7ad8c8070bb855c7c7bda86d824af365d8",
+      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-Setup-2.0.2-arm64.exe"
     },
     {
       "platform": "windows",
       "arch": "ia32",
       "kind": "exe",
-      "name": "Andromon-Setup-2.0.1-ia32.exe",
-      "size": 105346745,
-      "sha256": "9238291eafc5e74eedb8bdd19bd159e603efe34752d5d2ae2c776af8f7c24fc5",
-      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-Setup-2.0.1-ia32.exe"
+      "name": "Andromon-Setup-2.0.2-ia32.exe",
+      "size": 102227075,
+      "sha256": "70fca6d04464839320930d938b884bcd291037994efdeb2af7aa6228def3bb18",
+      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-Setup-2.0.2-ia32.exe"
     },
     {
       "platform": "windows",
       "arch": "x64",
       "kind": "exe",
-      "name": "Andromon-Setup-2.0.1-x64.exe",
-      "size": 127168789,
-      "sha256": "7ec03a973462dc7eb7f57a80c67f800254ffb9d9e1e6dd8c3a95298f8eefb8ba",
-      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-Setup-2.0.1-x64.exe"
+      "name": "Andromon-Setup-2.0.2-x64.exe",
+      "size": 124048676,
+      "sha256": "21e88c0c7a3d4acc1877b4e7d423787f6acb7eda2b20572ec86a836148b42d1f",
+      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-Setup-2.0.2-x64.exe"
     },
     {
       "platform": "windows",
       "arch": "",
       "kind": "exe",
-      "name": "Andromon-Setup-2.0.1.exe",
-      "size": 247617435,
-      "sha256": "a8d80cb8737af2847f06c60ce4b81c191c8038d50ebf75962a7ede315a8613d5",
-      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-Setup-2.0.1.exe"
+      "name": "Andromon-Setup-2.0.2.exe",
+      "size": 241333235,
+      "sha256": "e2f324db39e6e5a6db333feb08238992c1da66391d8d0380330dbec18d97f882",
+      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-Setup-2.0.2.exe"
     },
     {
       "platform": "web",
       "arch": "",
       "kind": "zip",
-      "name": "Andromon-Web-2.0.1.zip",
-      "size": 7626775,
-      "sha256": "ae20c103991e51a275496346d703e5a6ce3b55ef7660b5d917b0a6c6fec9a72b",
-      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.1/Andromon-Web-2.0.1.zip"
+      "name": "Andromon-Web-2.0.2.zip",
+      "size": 2529826,
+      "sha256": "ddd72c631e5174654c2dd3d3e12ae8c673431606bac32a947182e31213be6a87",
+      "url": "https://github.com/Deshan555/Andromon_Releases/releases/download/v2.0.2/Andromon-Web-2.0.2.zip"
     }
   ]
 }
