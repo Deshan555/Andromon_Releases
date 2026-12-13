@@ -1,47 +1,47 @@
 {
   "repository": "Deshan555/Andromon_Releases",
-  "date": "2026-12-12T18:18:00.443Z",
-  "total": 730,
+  "date": "2026-12-13T17:48:37.627Z",
+  "total": 756,
   "platforms": {
-    "windows": 293,
+    "windows": 307,
     "mac": 88,
-    "linux": 151,
-    "android": 182,
-    "web": 16
+    "linux": 152,
+    "android": 192,
+    "web": 17
   },
   "releases": [
     {
       "tag": "v2.0.2",
       "published": "2026-12-05T13:51:15Z",
       "prerelease": false,
-      "downloads": 369,
+      "downloads": 395,
       "platforms": {
-        "windows": 155,
+        "windows": 169,
         "mac": 23,
-        "linux": 64,
-        "android": 115,
-        "web": 12
+        "linux": 65,
+        "android": 125,
+        "web": 13
       },
       "files": [
         {
           "name": "Andromon-Setup-2.0.2-x64.exe",
           "platform": "windows",
-          "downloads": 119
+          "downloads": 128
         },
         {
           "name": "Andromon-Companion-2.0.2.apk",
           "platform": "android",
-          "downloads": 115
+          "downloads": 125
         },
         {
           "name": "Andromon-2.0.2-x86_64.AppImage",
           "platform": "linux",
-          "downloads": 28
+          "downloads": 29
         },
         {
           "name": "Andromon-Setup-2.0.2.exe",
           "platform": "windows",
-          "downloads": 26
+          "downloads": 29
         },
         {
           "name": "Andromon-2.0.2-amd64.deb",
@@ -56,11 +56,16 @@
         {
           "name": "Andromon-Web-2.0.2.zip",
           "platform": "web",
-          "downloads": 12
+          "downloads": 13
         },
         {
           "name": "Andromon-2.0.2-x64.dmg",
           "platform": "mac",
+          "downloads": 9
+        },
+        {
+          "name": "Andromon-Setup-2.0.2-arm64.exe",
+          "platform": "windows",
           "downloads": 9
         },
         {
@@ -74,14 +79,9 @@
           "downloads": 8
         },
         {
-          "name": "Andromon-Setup-2.0.2-arm64.exe",
-          "platform": "windows",
-          "downloads": 8
-        },
-        {
           "name": "Andromon-Setup-2.0.2-ia32.exe",
           "platform": "windows",
-          "downloads": 2
+          "downloads": 3
         }
       ]
     },
