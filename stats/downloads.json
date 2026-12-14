@@ -1,12 +1,12 @@
 {
   "repository": "Deshan555/Andromon_Releases",
-  "date": "2026-12-13T17:48:37.627Z",
-  "total": 756,
+  "date": "2026-12-14T19:21:18.582Z",
+  "total": 781,
   "platforms": {
-    "windows": 307,
-    "mac": 88,
-    "linux": 152,
-    "android": 192,
+    "windows": 317,
+    "mac": 93,
+    "linux": 154,
+    "android": 200,
     "web": 17
   },
   "releases": [
@@ -14,24 +14,29 @@
       "tag": "v2.0.2",
       "published": "2026-12-05T13:51:15Z",
       "prerelease": false,
-      "downloads": 395,
+      "downloads": 420,
       "platforms": {
-        "windows": 169,
-        "mac": 23,
-        "linux": 65,
-        "android": 125,
+        "windows": 179,
+        "mac": 28,
+        "linux": 67,
+        "android": 133,
         "web": 13
       },
       "files": [
         {
           "name": "Andromon-Setup-2.0.2-x64.exe",
           "platform": "windows",
-          "downloads": 128
+          "downloads": 136
         },
         {
           "name": "Andromon-Companion-2.0.2.apk",
           "platform": "android",
-          "downloads": 125
+          "downloads": 133
+        },
+        {
+          "name": "Andromon-Setup-2.0.2.exe",
+          "platform": "windows",
+          "downloads": 30
         },
         {
           "name": "Andromon-2.0.2-x86_64.AppImage",
@@ -39,19 +44,14 @@
           "downloads": 29
         },
         {
-          "name": "Andromon-Setup-2.0.2.exe",
-          "platform": "windows",
-          "downloads": 29
-        },
-        {
           "name": "Andromon-2.0.2-amd64.deb",
           "platform": "linux",
-          "downloads": 20
+          "downloads": 21
         },
         {
           "name": "Andromon-2.0.2-arm64.dmg",
           "platform": "mac",
-          "downloads": 14
+          "downloads": 16
         },
         {
           "name": "Andromon-Web-2.0.2.zip",
@@ -61,17 +61,17 @@
         {
           "name": "Andromon-2.0.2-x64.dmg",
           "platform": "mac",
-          "downloads": 9
+          "downloads": 12
         },
         {
           "name": "Andromon-Setup-2.0.2-arm64.exe",
           "platform": "windows",
-          "downloads": 9
+          "downloads": 10
         },
         {
           "name": "Andromon-2.0.2-arm64.AppImage",
           "platform": "linux",
-          "downloads": 8
+          "downloads": 9
         },
         {
           "name": "Andromon-2.0.2-arm64.deb",
