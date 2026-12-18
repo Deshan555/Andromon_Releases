@@ -1,12 +1,12 @@
 {
   "repository": "Deshan555/Andromon_Releases",
-  "date": "2026-12-17T09:54:33.510Z",
-  "total": 822,
+  "date": "2026-12-18T09:39:37.563Z",
+  "total": 829,
   "platforms": {
-    "windows": 337,
+    "windows": 340,
     "mac": 95,
-    "linux": 160,
-    "android": 213,
+    "linux": 163,
+    "android": 214,
     "web": 17
   },
   "releases": [
@@ -14,39 +14,39 @@
       "tag": "v2.0.2",
       "published": "2026-12-05T13:51:15Z",
       "prerelease": false,
-      "downloads": 450,
+      "downloads": 457,
       "platforms": {
-        "windows": 195,
+        "windows": 198,
         "mac": 28,
-        "linux": 69,
-        "android": 145,
+        "linux": 72,
+        "android": 146,
         "web": 13
       },
       "files": [
         {
           "name": "Andromon-Setup-2.0.2-x64.exe",
           "platform": "windows",
-          "downloads": 148
+          "downloads": 150
         },
         {
           "name": "Andromon-Companion-2.0.2.apk",
           "platform": "android",
-          "downloads": 145
+          "downloads": 146
         },
         {
           "name": "Andromon-Setup-2.0.2.exe",
           "platform": "windows",
-          "downloads": 34
+          "downloads": 35
         },
         {
           "name": "Andromon-2.0.2-x86_64.AppImage",
           "platform": "linux",
-          "downloads": 31
+          "downloads": 33
         },
         {
           "name": "Andromon-2.0.2-amd64.deb",
           "platform": "linux",
-          "downloads": 21
+          "downloads": 22
         },
         {
           "name": "Andromon-2.0.2-arm64.dmg",
