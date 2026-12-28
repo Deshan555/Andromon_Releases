@@ -1,9 +1,9 @@
 {
   "repository": "Deshan555/Andromon_Releases",
-  "date": "2026-12-27T10:20:23.606Z",
-  "total": 947,
+  "date": "2026-12-28T11:35:20.149Z",
+  "total": 949,
   "platforms": {
-    "windows": 382,
+    "windows": 384,
     "mac": 111,
     "linux": 178,
     "android": 257,
@@ -14,9 +14,9 @@
       "tag": "v2.0.2",
       "published": "2026-12-05T13:51:15Z",
       "prerelease": false,
-      "downloads": 557,
+      "downloads": 559,
       "platforms": {
-        "windows": 233,
+        "windows": 235,
         "mac": 42,
         "linux": 83,
         "android": 184,
@@ -31,7 +31,7 @@
         {
           "name": "Andromon-Setup-2.0.2-x64.exe",
           "platform": "windows",
-          "downloads": 176
+          "downloads": 178
         },
         {
           "name": "Andromon-Setup-2.0.2.exe",
