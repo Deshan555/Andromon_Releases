@@ -1,12 +1,12 @@
 {
   "repository": "Deshan555/Andromon_Releases",
-  "date": "2026-12-29T11:01:46.624Z",
-  "total": 954,
+  "date": "2026-12-30T10:48:19.771Z",
+  "total": 961,
   "platforms": {
     "windows": 386,
     "mac": 111,
     "linux": 180,
-    "android": 258,
+    "android": 265,
     "web": 19
   },
   "releases": [
@@ -14,19 +14,19 @@
       "tag": "v2.0.2",
       "published": "2026-12-05T13:51:15Z",
       "prerelease": false,
-      "downloads": 564,
+      "downloads": 571,
       "platforms": {
         "windows": 237,
         "mac": 42,
         "linux": 85,
-        "android": 185,
+        "android": 192,
         "web": 15
       },
       "files": [
         {
           "name": "Andromon-Companion-2.0.2.apk",
           "platform": "android",
-          "downloads": 185
+          "downloads": 192
         },
         {
           "name": "Andromon-Setup-2.0.2-x64.exe",
