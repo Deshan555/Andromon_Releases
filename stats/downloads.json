@@ -1,11 +1,11 @@
 {
   "repository": "Deshan555/Andromon_Releases",
-  "date": "2026-12-30T10:48:19.771Z",
-  "total": 961,
+  "date": "2026-12-31T10:59:33.660Z",
+  "total": 962,
   "platforms": {
     "windows": 386,
     "mac": 111,
-    "linux": 180,
+    "linux": 181,
     "android": 265,
     "web": 19
   },
@@ -14,11 +14,11 @@
       "tag": "v2.0.2",
       "published": "2026-12-05T13:51:15Z",
       "prerelease": false,
-      "downloads": 571,
+      "downloads": 572,
       "platforms": {
         "windows": 237,
         "mac": 42,
-        "linux": 85,
+        "linux": 86,
         "android": 192,
         "web": 15
       },
@@ -46,7 +46,7 @@
         {
           "name": "Andromon-2.0.2-amd64.deb",
           "platform": "linux",
-          "downloads": 29
+          "downloads": 30
         },
         {
           "name": "Andromon-2.0.2-arm64.dmg",
