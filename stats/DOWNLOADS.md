@@ -1,18 +1,18 @@
 # Downloads
 
-Downloads of the installers, the phone app and the web build, as counted by GitHub, on 2027-01-01. Updated every day; the daily totals are in [history.csv](history.csv).
+Downloads of the installers, the phone app and the web build, as counted by GitHub, on 2027-01-02. Updated every day; the daily totals are in [history.csv](history.csv).
 
-**Total: 971**
+**Total: 983**
 
 | Windows | macOS | Linux | Android | Web |
 |---:|---:|---:|---:|---:|
-| 389 | 111 | 181 | 271 | 19 |
+| 392 | 113 | 182 | 277 | 19 |
 
 ## Per release
 
 | Release | Published | Downloads | Windows | macOS | Linux | Android | Web |
 |---|---|---:|---:|---:|---:|---:|---:|
-| [v2.0.2](https://github.com/Deshan555/Andromon_Releases/releases/tag/v2.0.2) | 2026-12-05 | 581 | 240 | 42 | 86 | 198 | 15 |
+| [v2.0.2](https://github.com/Deshan555/Andromon_Releases/releases/tag/v2.0.2) | 2026-12-05 | 593 | 243 | 44 | 87 | 204 | 15 |
 | [v2.0.1](https://github.com/Deshan555/Andromon_Releases/releases/tag/v2.0.1) | 2026-11-30 | 69 | 24 | 10 | 18 | 16 | 1 |
 | [v2.0.0](https://github.com/Deshan555/Andromon_Releases/releases/tag/v2.0.0) | 2026-11-30 | 16 | 4 | 3 | 4 | 4 | 1 |
 | [v1.0.5](https://github.com/Deshan555/Andromon_Releases/releases/tag/v1.0.5) | 2026-11-19 | 289 | 115 | 54 | 69 | 50 | 1 |
